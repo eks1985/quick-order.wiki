@@ -125,3 +125,5 @@ https://github.com/eks1985/quick-order
 
 ![](https://github.com/eks1985/quick-order/blob/master/deploy/assign-apps/010.png)
 
+Таким образом в результате деплоя вы получили полностью независимое веб приложение, доступное в интернет и свой экземпляр приложения firebase, который является поставщиком данных.
+
