@@ -42,7 +42,7 @@
 
 ![](https://github.com/eks1985/quick-order/blob/master/deploy/firebase-reg/3.png)
 
-Необходимо активировать пункты Anonimous Email/Password 
+Необходимо активировать пункты Anonimous и Email/Password 
 
 Этоо позволит пользователям авторизовываться в веб приложении, используя логин и пароль
 
