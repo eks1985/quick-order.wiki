@@ -42,13 +42,11 @@
 
 ![](https://github.com/eks1985/quick-order/blob/master/deploy/firebase-reg/3.png)
 
-Необходимо активировать пункт Email/Password
+Необходимо активировать пункты Anonimous Email/Password 
 
-Этот пункт позволит пользователям авторизовываться в веб приложении, используя логин и пароль
+Этоо позволит пользователям авторизовываться в веб приложении, используя логин и пароль
 
-![](https://github.com/eks1985/quick-order/blob/master/deploy/firebase-reg/4.png)
-
-![](https://github.com/eks1985/quick-order/blob/master/deploy/firebase-reg/5.png)
+![](https://github.com/eks1985/quick-order/blob/master/deploy/firebase-reg/001.png)
 
 На этом настройка приложения firebase закончена
 
@@ -70,5 +68,25 @@
 
 https://github.com/eks1985/quick-order
 
-Сделайте форк проекта (это создаст клон данного проекта).  
+Сделайте форк проекта. Это создаст клон quick-order и поместит его в ваши проекты.  
+
+![](https://github.com/eks1985/quick-order/blob/master/deploy/gh-pages/002.png)
+
+Перейдите в свои проекты, найдите только что клонированный quick-order и зайдите в проект
+
+![](https://github.com/eks1985/quick-order/blob/master/deploy/gh-pages/003.png)
+
+Перейдите в настройки и в блоке GitHub Pages выберите в качестве Source ветку master
+
+![](https://github.com/eks1985/quick-order/blob/master/deploy/gh-pages/004.png)
+
+![](https://github.com/eks1985/quick-order/blob/master/deploy/gh-pages/005.png)
+
+На этом развертывание веб приложения закончено и оно доступно в интернет
+
+![](https://github.com/eks1985/quick-order/blob/master/deploy/gh-pages/005.png)
+
+Подключение веб приложение к экземпляру firebase 
+---
+
 
