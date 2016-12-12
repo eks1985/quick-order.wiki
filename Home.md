@@ -1,1 +1,1 @@
-Welcome to the quick-order wiki!
+Quick order
