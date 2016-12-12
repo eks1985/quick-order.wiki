@@ -89,7 +89,7 @@ https://github.com/eks1985/quick-order
 Подключение веб приложение к экземпляру firebase 
 ---
 
-В момент первого запуска необходимо ввести apiKey и databaseURL вашего экземпляра firebase
+В момент первого запуска веб приложения необходимо ввести apiKey и databaseURL вашего экземпляра firebase
 
 ![](https://github.com/eks1985/quick-order/blob/master/deploy/assign-apps/001.png)
 
